@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29 09:18",
+  "updated": "2026-12-30 08:50",
   "versions": {
     "2.5": {
       "start": "",
@@ -753,23 +753,7 @@
     "3.7": {
       "start": "",
       "activities": [],
-      "codes": [
-        {
-          "code": "FALLINGSANCTUM",
-          "source": "3DM手游",
-          "url": "https://shouyou.3dmgame.com/gl/637136.html"
-        },
-        {
-          "code": "FINDSENTINEL",
-          "source": "3DM手游",
-          "url": "https://shouyou.3dmgame.com/gl/637136.html"
-        },
-        {
-          "code": "WAKINGMOON",
-          "source": "3DM手游",
-          "url": "https://shouyou.3dmgame.com/gl/637136.html"
-        }
-      ],
+      "codes": [],
       "welfare": [
         {
           "text": "鸣潮3.7版本可以获得多少星声统计-V3.7星声统计_3DM手游",
@@ -824,42 +808,6 @@
           "kind": "条目",
           "source": "3DM手游",
           "url": "https://shouyou.3dmgame.com/gl/638440.html"
-        },
-        {
-          "text": "《问道》手游新年大服【咩咩羊】火爆开服，海量福利！千万粉丝达人大圆哥自办50万奖金赛事即将开启！",
-          "kind": "条目",
-          "source": "3DM手游",
-          "url": "https://shouyou.3dmgame.com/gl/638440.html"
-        },
-        {
-          "text": "鸣潮3.7版卡池有哪些角色-V3.7卡池角色及前瞻福利码_3DM手游",
-          "kind": "条目",
-          "source": "3DM手游",
-          "url": "https://shouyou.3dmgame.com/gl/637136.html"
-        },
-        {
-          "text": "鸣潮V3.7卡池角色及前瞻福利码",
-          "kind": "条目",
-          "source": "3DM手游",
-          "url": "https://shouyou.3dmgame.com/gl/637136.html"
-        },
-        {
-          "text": "3.7版卡池有哪些角色-V3.7卡池角色及前瞻福利码，《鸣潮》3.7版本会在9月30日上线，新五星角色有两位：‌上半卡池的心月狐和下半卡池的锁暝‌，复刻角色方面，上半是千咲、尤诺，下半是琳奈、洛瑟菈。‌‌",
-          "kind": "条目",
-          "source": "3DM手游",
-          "url": "https://shouyou.3dmgame.com/gl/637136.html"
-        },
-        {
-          "text": "鸣潮V3.7卡池角色及前瞻福利码：",
-          "kind": "条目",
-          "source": "3DM手游",
-          "url": "https://shouyou.3dmgame.com/gl/637136.html"
-        },
-        {
-          "text": "以上就是鸣潮3.7版卡池有哪些角色，V3.7卡池角色及前瞻福利码，更多相关内容，请关注3dm手游网更新！",
-          "kind": "条目",
-          "source": "3DM手游",
-          "url": "https://shouyou.3dmgame.com/gl/637136.html"
         }
       ]
     },
